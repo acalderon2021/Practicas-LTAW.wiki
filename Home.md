@@ -13,7 +13,7 @@ Soy Adrián Calderón, y esta es mi wiki de **LTAW**.
 
 
 # Mi Curriculum Vitae
-## 👤📞Información sobre mi
+## 👤📞 Información sobre mi
 **Nombre:** Adrián Calderón  
 
 **Fecha de nacimiento:** Abril, 2003  
