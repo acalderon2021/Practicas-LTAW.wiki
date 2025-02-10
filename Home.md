@@ -20,7 +20,7 @@ Soy Adrián Calderón, y esta es mi wiki de **LTAW**.
 
 **Contacto:** a.calderon.2021@alumnos.urjc.es  
 
-**GitHub:** [github.com/usuario](https://github.com/acalderon2021)  
+**GitHub:** [github](https://github.com/acalderon2021)  
 
 **Ubicación:** Madrid, España  
 
