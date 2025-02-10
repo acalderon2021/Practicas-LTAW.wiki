@@ -36,9 +36,9 @@ Estudiante de Ingeniería de Sistemas Audiovisuales y Multimedia, en la Escuela 
 
 ## 🎓 Educación
 
-### Bachillerato Científico-Tecnológico | 2019 - 2021
+Bachillerato Científico-Tecnológico | 2019 - 2021  
 
-### Grado en Ingeniería de Sistemas Audiovisuales y Multimedia | 2021 - Actualidad
+Grado en Ingeniería de Sistemas Audiovisuales y Multimedia | 2021 - Actualidad  
 
 
 ## 🛠 Habilidades y conocimientos
