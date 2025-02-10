@@ -8,7 +8,7 @@ Soy Adrián Calderón, y esta es mi wiki de **LTAW**.
 * [¿Quién soy? - Mi Curriculum Vitae](https://github.com/acalderon2021/Practicas-LTAW/wiki#mi-curriculum-vitae)
 * [¿Qué equipos utilizo? - Mis dispositivos](https://github.com/acalderon2021/Practicas-LTAW/wiki#mis-dispositivos)
 * [¿Quieres saber más? - Enlaces de interés](https://github.com/acalderon2021/Practicas-LTAW/wiki#enlaces-de-inter%C3%A9s)
-* [Licencia](a)
+* [Licencia](https://github.com/acalderon2021/Practicas-LTAW/wiki#licencia)
 
 
 
