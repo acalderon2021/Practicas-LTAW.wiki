@@ -68,3 +68,14 @@ Para la mayoría de mis proyectos utilizo los equipos proporcionados por la univ
 | Tarjeta Gráfica |  |
 | Sistema Operativo | Windows 11 Pro & Ubuntu 24.04.1 |
 
+
+# Enlaces de interés
+Referencias a aspectos importantes en mi vida.  
+## Mi universidad, el lugar en el que estoy estudiando  
+[![URJC](https://github.com/acalderon2021/Practicas-LTAW/blob/main/P0/Logo-urjc.png)](https://www.urjc.es/)
+## Como amante del motor, tengo una marca de coches favorita...
+[![AUDI](https://github.com/acalderon2021/Practicas-LTAW/blob/main/P0/audi.png)](https://www.urjc.es/)
+
+
+
+
