@@ -74,7 +74,10 @@ Referencias a aspectos importantes en mi vida.
 ## Mi universidad, el lugar en el que estoy estudiando  
 [![URJC](https://github.com/acalderon2021/Practicas-LTAW/blob/main/P0/Logo-urjc.png)](https://www.urjc.es/)
 ## Como amante del motor, tengo una marca de coches favorita...
-[![AUDI](https://github.com/acalderon2021/Practicas-LTAW/blob/main/P0/audi.png)](https://www.urjc.es/)
+<a href="https://www.audi.es/es/">
+  <img src="https://github.com/acalderon2021/Practicas-LTAW/blob/main/P0/audi.png" alt="AUDI" width="300">
+</a>
+
 
 
 
