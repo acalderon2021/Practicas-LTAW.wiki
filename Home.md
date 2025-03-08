@@ -58,14 +58,14 @@ Grado en Ingeniería de Sistemas Audiovisuales y Multimedia | 2021 - Actualidad
 
 
 # Mis dispositivos
-Para la mayoría de mis proyectos utilizo los equipos proporcionados por la universidad, de los laboratorios Linux de acceso libre. Estos equipos cuentan con Ubuntu 24.04.1. No obstante, cuando estoy en casa, me conecto a ellos para trabajar de forma remota a través de VNCWeb. Es una alternativa muy cómoda para el trabajo a distancia. Para conectarme, utilizo mi ordenador personal. Es un equipo de hace bastantes años que adquirí cuando comencé a jugar a videojugeos. A continuación detallo sus características:
+Para la mayoría de mis proyectos utilizo los equipos proporcionados por la universidad, de los laboratorios Linux de acceso libre. Estos equipos cuentan con Ubuntu 24.04.1. No obstante, cuando estoy en casa, me conecto a ellos para trabajar de forma remota a través de VNCWeb. Es una alternativa muy cómoda para el trabajo a distancia. Para conectarme, utilizo mi ordenador personal. Es un equipo de hace bastantes años que adquirí cuando comencé a jugar a videojuegos. A continuación detallo sus características:
 | Componente | Modelo |
 |----------------------|-------------------------|
-| Procesador |  |
-| Placa base |  |
-| Memoria RAM |  |
-| Almacenamiento |  |
-| Tarjeta Gráfica |  |
+| Procesador | Inter Pentium Gold G5400 |
+| Placa base | B360M PRO-VH |
+| Memoria RAM | 16 GB |
+| Almacenamiento | 1 TB HDD - 1 TB SDD |
+| Tarjeta Gráfica | NVIDIA GeForce GTX 1650 |
 | Sistema Operativo | Windows 11 Pro & Ubuntu 24.04.1 |
 
 
