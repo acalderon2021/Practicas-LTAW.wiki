@@ -19,5 +19,5 @@
 
 ---
 
-## 🚀 Mejoras Futuras
+## 🚀 Mejoras
 
