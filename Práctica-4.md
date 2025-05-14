@@ -13,6 +13,8 @@
 ### [Repositorio](https://github.com/acalderon2021/Practicas-LTAW/tree/main/P4)
 ### Objetivo: Convertir el servidor de Chat de la [práctica 3](https://github.com/acalderon2021/Practicas-LTAW/tree/main/P3) en una aplicación Electron nativa.
 
+---
+
 ## 📌 Documentación Técnica
 
 ### Tecnologías utilizadas
