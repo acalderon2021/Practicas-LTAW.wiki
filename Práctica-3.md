@@ -12,6 +12,7 @@
 ### Autor: Adrián Calderón González
 ### [Repositorio](https://github.com/acalderon2021/Practicas-LTAW/tree/main/P3)
 ### Objetivo: Crear una aplicación Web de Chat utilizando websockets a través de la biblioteca Socket.io. 
+### [Guión](https://github.com/myTeachingURJC/2024-2025-LTAW/wiki/L9:-Practica-3_1)
 
 ---
 ## 📌 Documentación Técnica
