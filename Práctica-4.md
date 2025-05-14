@@ -45,11 +45,11 @@ Abre [este enlace](https://github.com/acalderon2021/Practicas-LTAW/tree/main/P4)
 La práctica requiere tener instalado:
 * Node.js
 * NPM (lo puedes instalar según esta documentación: [S8: NPM. Paquetes para node.js](https://github.com/myTeachingURJC/2024-2025-LTAW/wiki/S8:-NPM.-Paquetes-para-node.js)
-* * **Socket.io
-* * **Express
-* * **Colors
-* * **ip
-* * **qrcode
+* Socket.io
+* Express
+* Colors
+* ip
+* qrcode
 
 
 3. Ejecutar el proyecto  
