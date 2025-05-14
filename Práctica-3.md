@@ -51,7 +51,7 @@ La práctica requiere tener instalado:
 * NPM (lo puedes instalar según esta documentación: [S8: NPM. Paquetes para node.js](https://github.com/myTeachingURJC/2024-2025-LTAW/wiki/S8:-NPM.-Paquetes-para-node.js))
 * Socket.io
 * Express
-* Colors
+* Colors  
 Para instalar las dependencias de forma automática, ejecuta `npm i` en el directorio donde tengas el archivo `package.json`, y se hará de forma automática.
 
 
