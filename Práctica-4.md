@@ -1,4 +1,4 @@
-# 📚 Wiki del Proyecto:
+# 📚 Wiki del Proyecto: Aplicación de Chat con servidor Electron
 
 ## Índice
 
