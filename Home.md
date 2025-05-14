@@ -72,14 +72,14 @@ Para la mayoría de mis proyectos utilizo los equipos proporcionados por la univ
 # Enlaces de interés
 Referencias a aspectos importantes en mi vida.  
 ## Mi universidad, el lugar en el que estoy estudiando  
-[![URJC](https://github.com/acalderon2021/Practicas-LTAW/blob/main/P0/Logo-urjc.png)](https://www.urjc.es/)
+[![URJC](https://github.com/acalderon2021/Practicas-LTAW/blob/main/P0/wiki/Logo-urjc.png)](https://www.urjc.es/)
 ## Como amante del motor, tengo una marca de coches favorita...
 <a href="https://www.audi.es/es/">
-  <img src="https://github.com/acalderon2021/Practicas-LTAW/blob/main/P0/audi.png" alt="AUDI" width="300">
+  <img src="https://github.com/acalderon2021/Practicas-LTAW/blob/main/P0/wiki/audi.png" alt="AUDI" width="300">
 </a>
 
 # Licencia
-![](https://github.com/acalderon2021/Practicas-LTAW/blob/main/P0/Logo-cc-by-sa.svg)
+![](https://github.com/acalderon2021/Practicas-LTAW/blob/main/P0/wiki/Logo-cc-by-sa.svg)
 
 
 
