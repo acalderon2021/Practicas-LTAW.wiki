@@ -34,19 +34,16 @@ La estructura del proyecto es la siguiente:
 
 ## 🧑‍💻 Manual de Usuario
 El proceso de ejecución del proyecto es muy sencillo.
-1. Clonar el repositorio
-
+1. Clonar el repositorio  
 Abre [este enlace](https://github.com/acalderon2021/Practicas-LTAW/tree/main/P1) en tu navegador. Haz un "git clone" de este repositorio o descárgalo en formato ZIP.
 
 
-2. Requisitos
-
-La práctica requiere tener instalado:
+2. Requisitos  
+La práctica requiere tener instalado:  
 * Node.js
 
 
-3. Ejecutar el proyecto
-
+3. Ejecutar el proyecto  
 Navega a la carpeta donde descomprimiste el repositorio y abre una terminal. Ejecuta el archivo `tienda.js` mediante el comando `node tienda.js`. Abre un navegador y conéctate a la dirección [localhost](http://localhost:8001), en el puerto 8001. Ahí tendrás la apariencia de una página web común.
 
 
