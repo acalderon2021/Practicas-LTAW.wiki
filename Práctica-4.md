@@ -71,6 +71,6 @@ Las mejoras que he incluido en esta práctica son:
 * Mostrar la URL de conexión mediante un código QR en la interfaz gráfica. De esta manera la gente lo puede abrir fácilmente desde sus móviles sin escribir nada. Para ello, instalé mediante NPM el módulo `qrcode` y lo implementé en los ficheros correspondientes.
 
 
-#Licencia
+
 # Licencia
 ![](https://github.com/acalderon2021/Practicas-LTAW/blob/main/P0/wiki/Logo-cc-by-sa.svg)
