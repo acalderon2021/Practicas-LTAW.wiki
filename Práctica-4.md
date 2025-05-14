@@ -44,7 +44,7 @@ Abre [este enlace](https://github.com/acalderon2021/Practicas-LTAW/tree/main/P4)
 2. Instalar dependencias  
 La práctica requiere tener instalado:
 * Node.js
-* NPM (lo puedes instalar según esta documentación: [S8: NPM. Paquetes para node.js](https://github.com/myTeachingURJC/2024-2025-LTAW/wiki/S8:-NPM.-Paquetes-para-node.js)
+* NPM (lo puedes instalar según esta documentación: [S8: NPM. Paquetes para node.js](https://github.com/myTeachingURJC/2024-2025-LTAW/wiki/S8:-NPM.-Paquetes-para-node.js))
 * Socket.io
 * Express
 * Colors
