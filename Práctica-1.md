@@ -11,7 +11,7 @@
 ## Datos del proyecto
 ### Autor: Adrián Calderón González
 ### [Repositorio](https://github.com/acalderon2021/Practicas-LTAW/tree/main/P1)
-### Objetivo: Crear una aplicación web que sea una tienda on-line estática. Crearé elservidor web (back-end) mediante node.js y la presentación al usuario (front-end). 
+### Objetivo: Crear una aplicación web que sea una tienda on-line estática. Crearé el servidor web (back-end) mediante node.js y la presentación al usuario (front-end). 
 
 ---
 
