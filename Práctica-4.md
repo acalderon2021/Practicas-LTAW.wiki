@@ -4,7 +4,7 @@
 
 * [📌 Documentación Técnica](#-documentación-técnica)
 * [🧑‍💻 Manual de Usuario](#-manual-de-usuario)
-* [🚀 Mejoras](#-mejoras-futuras)
+* [🚀 Mejoras](#-mejoras)
 * [Licencia](https://github.com/acalderon2021/Practicas-LTAW/wiki/Pr%C3%A1ctica-4#licencia)
 ---
 
