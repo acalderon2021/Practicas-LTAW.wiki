@@ -27,7 +27,7 @@ La estructura del proyecto es la siguiente:
 - `chat-client.js`: Scrip que gestiona la lógica del cliente web para el chat
 - `index.html`, `index.css`, `index.js`: Archivos que definen y controlan la interfaz de usuario de la aplicación (clientes) a través del navegador.
 - `chat-server.js`: Script que gestiona el servidor de chat en tiempo real con Node.js, Express y Socket.IO.
-- `renderer.js`, `renderer.html`, `renderer.css`: Script que definen y controlan la interfaz gráfica del servidor y la conectan con las funcionalidades de este servidor en Electron.
+- `renderer.js`, `renderer.html`, `renderer.css`: Scripts que definen y controlan la interfaz gráfica del servidor y la conectan con las funcionalidades de este servidor en Electron.
 - `package.json`: Archivo de configuración del proyecto, que incluye dependencias y scripts.
 - `logo-urjc.png`, `notificacion.mp3`: Archivos para completar la parte audiovisual
 
@@ -36,9 +36,41 @@ La estructura del proyecto es la siguiente:
 ---
 
 ## 🧑‍💻 Manual de Usuario
+Para ejecutar esta práctica no se requieren conocimientos muy avanzados de ningún software. A continuación, se detallan los pasos.
+1. Clonar el repositorio
+Abre [este enlace](https://github.com/acalderon2021/Practicas-LTAW/tree/main/P4) en tu navegador. Haz un "git clone" de este repositorio o descárgalo en formato ZIP.
 
+
+2. Instalar dependencias
+La práctica requiere tener instalado:
+* Node.js
+* NPM (lo puedes instalar según esta documentación: [S8: NPM. Paquetes para node.js](https://github.com/myTeachingURJC/2024-2025-LTAW/wiki/S8:-NPM.-Paquetes-para-node.js)
+* * **Socket.io
+* * **Express
+* * **Colors
+* * **ip
+* * **qrcode
+
+
+3. Ejecutar el proyecto
+Navega a la carpeta donde descomprimiste el repositorio y abre una terminal. En ella, ejecuta `npm start`. Este comando te abrirá directamente el servidor y la interfaz gráfica del mismo. Para conectar clientes y poder chatear, copia y pega la URL del servidor en el navegador o escanea el código QR que aparece en pantalla. Al entrar, se te pedirá un nombre de usuario y podrás chatear en tiempo real.
+
+
+**Información adicional**
+
+Si encuentras algún error durante la ejecución, verifica que Node.js esté correctamente instalado y que todas las dependencias se hayan instalado sin problemas.
+
+Para detener la aplicación, simplemente cierra la ventana que se abrió del servidor.
 
 ---
 
 ## 🚀 Mejoras
 
+Las mejoras que he incluido en esta práctica son:
+* Empaquetado de la app para Linux, mediante `npm run dist`, obteniendo la AppImage. Para ello, instalé el builder de electron y añadí lo necesario al `package.json`
+* Mostrar la URL de conexión mediante un código QR en la interfaz gráfica. De esta manera la gente lo puede abrir fácilmente desde sus móviles sin escribir nada. Para ello, instalé mediante NPM el módulo `qrcode` y lo implementé en los ficheros correspondientes.
+
+
+#Licencia
+# Licencia
+![](https://github.com/acalderon2021/Practicas-LTAW/blob/main/P0/wiki/Logo-cc-by-sa.svg)
