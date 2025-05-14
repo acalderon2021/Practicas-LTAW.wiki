@@ -1,11 +1,11 @@
 # 📚 Wiki del Proyecto: Aplicación de Chat con servidor Electron
 
-## Índice
+## Contenidos
 
-1. [📌 Documentación Técnica](#-documentación-técnica)
-2. [🧑‍💻 Manual de Usuario](#-manual-de-usuario)
-3. [🚀 Mejoras](#-mejoras-futuras)
-
+* [📌 Documentación Técnica](#-documentación-técnica)
+* [🧑‍💻 Manual de Usuario](#-manual-de-usuario)
+* [🚀 Mejoras](#-mejoras-futuras)
+* [Licencia](https://github.com/acalderon2021/Practicas-LTAW/wiki/Pr%C3%A1ctica-4#licencia)
 ---
 
 ## 📌 Documentación Técnica
