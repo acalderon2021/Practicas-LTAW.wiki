@@ -8,6 +8,11 @@
 * [Licencia](https://github.com/acalderon2021/Practicas-LTAW/wiki/Pr%C3%A1ctica-4#licencia)
 ---
 
+## Datos del proyecto
+### Autor: Adrián Calderón González
+### [Repositorio](https://github.com/acalderon2021/Practicas-LTAW/tree/main/P4)
+### Objetivo: Convertir el servidor de Chat de la [práctica 3](https://github.com/acalderon2021/Practicas-LTAW/tree/main/P3) en una aplicación Electron nativa.
+
 ## 📌 Documentación Técnica
 
 ### Tecnologías utilizadas
@@ -32,7 +37,14 @@ La estructura del proyecto es la siguiente:
 - `package.json`: Asegura que las dependencias se instalen con las mismas versiones en todos los entornos.
 - `logo-urjc.png`, `notificacion.mp3`: Archivos para completar la parte audiovisual.
 
-
+En la interfaz del servidor se muestran:
+* Versión de node
+* Versión de Electron
+* Versión de Chrome
+* URL a la que se deben conectar los clientes para chatear
+* QR para conexión directa
+* Mensajes de los usuarios
+* Botón de pruebas para enviar un mensaje a todos los clientes conectados
 
 ---
 
@@ -71,7 +83,7 @@ Las mejoras que he incluido en esta práctica son:
 * Empaquetado de la app para Linux, mediante `npm run dist`, obteniendo la AppImage. Para ello, instalé el builder de electron y añadí lo necesario al `package.json`. Sin embargo, por el tamaño del fichero AppImage, no puedo subirlo a git. Tiene un tamaño de 318,4 MB y el límite son 100 MB.
 * Mostrar la URL de conexión mediante un código QR en la interfaz gráfica. De esta manera la gente lo puede abrir fácilmente desde sus móviles sin escribir nada. Para ello, instalé mediante NPM el módulo `qrcode` y lo implementé en los ficheros correspondientes.
 
-
+---
 
 # Licencia
 ![](https://github.com/acalderon2021/Practicas-LTAW/blob/main/P0/wiki/Logo-cc-by-sa.svg)
