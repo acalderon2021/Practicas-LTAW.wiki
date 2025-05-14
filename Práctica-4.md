@@ -64,8 +64,8 @@ La práctica requiere tener instalado:
 * Express
 * Colors
 * ip
-* qrcode
-
+* qrcode  
+Para instalar las dependencias de forma automática, ejecuta npm i en el directorio donde tengas el archivo package.json, y se hará de forma automática.
 
 3. Ejecutar el proyecto  
 Navega a la carpeta donde descomprimiste el repositorio y abre una terminal. En ella, ejecuta `npm start`. Este comando te abrirá directamente el servidor y la interfaz gráfica del mismo. Para conectar clientes y poder chatear, copia y pega la URL del servidor en el navegador o escanea el código QR que aparece en pantalla. Al entrar, se te pedirá un nombre de usuario y podrás chatear en tiempo real.  
