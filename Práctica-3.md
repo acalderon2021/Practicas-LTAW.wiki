@@ -77,6 +77,7 @@ Las mejoras que he incluido en esta práctica son:
 * Mostrar los usuarios que están conectados
 * Mensajes directos entre usuarios mediante "/dm", que no será visible para el resto de usuarios
 * Mención en el chat mediante "@" con mensaje especial para el usuario mencionado
+* Configuración de los colores del texto y la interfaz
 
 # Licencia
 ![](https://github.com/acalderon2021/Practicas-LTAW/blob/main/P0/wiki/Logo-cc-by-sa.svg)
