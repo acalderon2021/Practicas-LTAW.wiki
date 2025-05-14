@@ -12,10 +12,10 @@
 
 ### Tecnologías utilizadas
 - **Node.js**: Entorno de ejecución para JavaScript en el servidor.
-- **CSS**: 
-- **http**: 
-- **fs**: 
-- **html**: 
+- **CSS**: Lenguaje de estilos  para dar formato visual.
+- **http**: Creación del servidor HTTP que gestiona las peticiones del navegador
+- **fs**: Para leer archivos del sistema y devolverlos como respuesta
+- **html**: Lenguaje de marcado para estructurar la tienda y los productos
 
 ### Estructura del Proyecto
 
@@ -44,7 +44,7 @@ La práctica requiere tener instalado:
 
 
 3. Ejecutar el proyecto
-Navega a la carpeta donde descomprimiste el repositorio y abre una terminal. Ejecuta el archivo `tienda.js` mediante el comando `node tienda.js`. Abre un navegador y conéctate a la dirección `localhost`, en el puerto 8001. Ahí tendrás la apariencia de una página web común.
+Navega a la carpeta donde descomprimiste el repositorio y abre una terminal. Ejecuta el archivo `tienda.js` mediante el comando `node tienda.js`. Abre un navegador y conéctate a la dirección [localhost](http://localhost:8001), en el puerto 8001. Ahí tendrás la apariencia de una página web común.
 
 
 Para detener el servidor de la tienda, haz `CTRL + C` en el terminal de ejecución.
