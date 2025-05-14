@@ -2,10 +2,17 @@
 
 ## Contenidos
 
+* [📝 Datos del proyecto](#datos-del-proyecto)
 * [📌 Documentación Técnica](#-documentación-técnica)
 * [🧑‍💻 Manual de Usuario](#-manual-de-usuario)
 * [🚀 Mejoras](#-mejoras)
 * [Licencia](https://github.com/acalderon2021/Practicas-LTAW/wiki/Pr%C3%A1ctica-1#licencia)
+---
+## Datos del proyecto
+### Autor: Adrián Calderón González
+### [Repositorio](https://github.com/acalderon2021/Practicas-LTAW/tree/main/P1)
+### Objetivo: Crear una aplicación web que sea una tienda on-line estática. Crearé elservidor web (back-end) mediante node.js y la presentación al usuario (front-end). 
+
 ---
 
 ## 📌 Documentación Técnica
@@ -56,7 +63,7 @@ Para detener el servidor de la tienda, haz `CTRL + C` en el terminal de ejecuci�
 Las mejoras que he incluido en esta práctica son:
 * Recurso /ls, que es una puerta trasera. Al introducir este recurso en la URL, se genera una página dinámica que muestra un listado de los ficheros de la carpeta en la que está todo el contenido de la tienda. Hace un filtrado para no mostrar las sesiones de teoría relacionadas.
 
-
+---
 
 # Licencia
 ![](https://github.com/acalderon2021/Practicas-LTAW/blob/main/P0/wiki/Logo-cc-by-sa.svg)
