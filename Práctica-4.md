@@ -1,7 +1,7 @@
 # 📚 Wiki del Proyecto: Aplicación de Chat con servidor Electron
 
 ## Contenidos
-
+* [📝 Datos del proyecto](#datos-del-proyecto)
 * [📌 Documentación Técnica](#-documentación-técnica)
 * [🧑‍💻 Manual de Usuario](#-manual-de-usuario)
 * [🚀 Mejoras](#-mejoras)
