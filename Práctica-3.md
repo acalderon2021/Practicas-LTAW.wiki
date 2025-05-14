@@ -58,7 +58,7 @@ Para instalar las dependencias de forma automática, ejecuta `npm i` en el direc
 
 3. Ejecutar el proyecto  
 Navega a la carpeta donde descomprimiste el repositorio y abre una terminal. En ella, ejecuta `node chat-server.js`. El servidor del chat se abrirá. A continuación abre un navegador y conéctate a [tu dirección localhost en el puerto 8080](http://localhost:8080/). Al abrir el navegador, introduce un nickname o elige conectarte en Anónimo. Ya podrás chatear. Puedes probar a abrir más pestañas para conectarte y hablar entre ellas.  
-Éstos son los comandos que puedes ejecutar:  
+Estos son los comandos que puedes ejecutar:  
 * /help: Mostrará una lista con todos los comandos soportados
 * /list: Devolverá el número de usuarios conectados
 * /hello: El servidor nos devolverá el saludo
