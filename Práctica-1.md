@@ -12,6 +12,7 @@
 ### Autor: Adrián Calderón González
 ### [Repositorio](https://github.com/acalderon2021/Practicas-LTAW/tree/main/P1)
 ### Objetivo: Crear una aplicación web que sea una tienda on-line estática. Crearé el servidor web (back-end) mediante node.js y la presentación al usuario (front-end)
+### [Guión](https://github.com/myTeachingURJC/2024-2025-LTAW/wiki/L3:-Practica-1_1)
 
 ---
 
