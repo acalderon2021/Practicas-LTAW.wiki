@@ -35,13 +35,13 @@ La estructura del proyecto es la siguiente:
 
 ---
 
-## 🧑‍💻 Manual de Usuario
+## 🧑‍💻 Manual de Usuario  
 Para ejecutar esta práctica no se requieren conocimientos muy avanzados de ningún software. A continuación, se detallan los pasos.
-1. Clonar el repositorio
+1. Clonar el repositorio  
 Abre [este enlace](https://github.com/acalderon2021/Practicas-LTAW/tree/main/P4) en tu navegador. Haz un "git clone" de este repositorio o descárgalo en formato ZIP.
 
 
-2. Instalar dependencias
+2. Instalar dependencias  
 La práctica requiere tener instalado:
 * Node.js
 * NPM (lo puedes instalar según esta documentación: [S8: NPM. Paquetes para node.js](https://github.com/myTeachingURJC/2024-2025-LTAW/wiki/S8:-NPM.-Paquetes-para-node.js)
@@ -52,7 +52,7 @@ La práctica requiere tener instalado:
 * * **qrcode
 
 
-3. Ejecutar el proyecto
+3. Ejecutar el proyecto  
 Navega a la carpeta donde descomprimiste el repositorio y abre una terminal. En ella, ejecuta `npm start`. Este comando te abrirá directamente el servidor y la interfaz gráfica del mismo. Para conectar clientes y poder chatear, copia y pega la URL del servidor en el navegador o escanea el código QR que aparece en pantalla. Al entrar, se te pedirá un nombre de usuario y podrás chatear en tiempo real.
 
 
