@@ -54,7 +54,6 @@ La práctica requiere tener instalado:
 
 3. Ejecutar el proyecto  
 Navega a la carpeta donde descomprimiste el repositorio y abre una terminal. En ella, ejecuta `npm start`. Este comando te abrirá directamente el servidor y la interfaz gráfica del mismo. Para conectar clientes y poder chatear, copia y pega la URL del servidor en el navegador o escanea el código QR que aparece en pantalla. Al entrar, se te pedirá un nombre de usuario y podrás chatear en tiempo real.  
-
 Otra forma de ejecución más sencilla es mediante la AppImage. Dentro de ese repositorio, ejecuta `./chat-electron-0.1.0.AppImage` en el directorio de dicho archivo. Se abrirá inmediatamente la interfaz del servidor, que se abrirá automáticamente también. El resto del proceso es idéntico a la otra forma de ejecución.
 
 **Información adicional**
