@@ -11,15 +11,15 @@
 ## Datos del proyecto
 ### Autor: Adrián Calderón González
 ### [Repositorio](https://github.com/acalderon2021/Practicas-LTAW/tree/main/P1)
-### Objetivo: Crear una aplicación web que sea una tienda on-line estática. Crearé el servidor web (back-end) mediante node.js y la presentación al usuario (front-end). 
+### Objetivo: Crear una aplicación web que sea una tienda on-line estática. Crearé el servidor web (back-end) mediante node.js y la presentación al usuario (front-end)
 
 ---
 
 ## 📌 Documentación Técnica
 
 ### Tecnologías utilizadas
-- **Node.js**: Entorno de ejecución para JavaScript en el servidor.
-- **CSS**: Lenguaje de estilos  para dar formato visual.
+- **Node.js**: Entorno de ejecución para JavaScript en el servidor
+- **CSS**: Lenguaje de estilos  para dar formato visual
 - **http**: Creación del servidor HTTP que gestiona las peticiones del navegador
 - **fs**: Para leer archivos del sistema y devolverlos como respuesta
 - **html**: Lenguaje de marcado para estructurar la tienda y los productos
@@ -28,12 +28,12 @@
 
 La estructura del proyecto es la siguiente:
 
-- `tienda.js`: Archivo principal que gestiona el servidor Http mediante node.js. El servidor analiza la URL solicitada y, según la ruta, lee y sirve el archivo correspondiente. Si se accede a /ls, lista directorios y archivos. Gestiona también los errores.
-- `styles.css`: Archivo que gestiona la interfaz principal de las páginas estáticas.
-- `index.html`: Página principal de la tienda.
-- `audi_s1.html`,`audi_s2.html`,`audi_s3.html`,`audi_s4.html`,`audi_rs2.html`: Páginas de los productos de la tienda. Incluyen estilo propio para añadir los visores de las imágenes.
-- `error.html`: Página de gestión de errores.
-- `Visuales`: Es un directorio que incluye todas las imágenes utilizadas, divididas a su vez en directorios.
+- `tienda.js`: Archivo principal que gestiona el servidor Http mediante node.js. El servidor analiza la URL solicitada y, según la ruta, lee y sirve el archivo correspondiente. Si se accede a /ls, lista directorios y archivos. Gestiona también los errores
+- `styles.css`: Archivo que gestiona la interfaz principal de las páginas estáticas
+- `index.html`: Página principal de la tienda
+- `audi_s1.html`,`audi_s2.html`,`audi_s3.html`,`audi_s4.html`,`audi_rs2.html`: Páginas de los productos de la tienda. Incluyen estilo propio para añadir los visores de las imágenes
+- `error.html`: Página de gestión de errores
+- `Visuales`: Es un directorio que incluye todas las imágenes utilizadas, divididas a su vez en directorios
 
 
 
