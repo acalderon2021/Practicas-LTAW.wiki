@@ -38,7 +38,7 @@ El proceso de ejecución del proyecto es muy sencillo.
 Abre [este enlace](https://github.com/acalderon2021/Practicas-LTAW/tree/main/P1) en tu navegador. Haz un "git clone" de este repositorio o descárgalo en formato ZIP.
 
 
-2.Requisitos
+2. Requisitos
 La práctica requiere tener instalado:
 * Node.js
 
