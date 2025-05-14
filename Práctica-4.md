@@ -84,6 +84,8 @@ Para detener la aplicación, simplemente cierra la ventana que se abrió del ser
 Las mejoras que he incluido en esta práctica son:
 * Empaquetado de la app para Linux, mediante `npm run dist`, obteniendo la AppImage. Para ello, instalé el builder de electron y añadí lo necesario al `package.json`. Sin embargo, por el tamaño del fichero AppImage, no puedo subirlo a git. Tiene un tamaño de 318,4 MB y el límite son 100 MB.
 * Mostrar la URL de conexión mediante un código QR en la interfaz gráfica. De esta manera la gente lo puede abrir fácilmente desde sus móviles sin escribir nada. Para ello, instalé mediante NPM el módulo `qrcode` y lo implementé en los ficheros correspondientes.
+* Personalización de las interfaces del chat.
+* Además de número de usuarios conectados, muestran los nicks de todos ellos.
 
 ---
 
