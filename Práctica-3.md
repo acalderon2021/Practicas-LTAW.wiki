@@ -26,14 +26,14 @@
 
 ### Estructura del Proyecto
 
-La estructura del proyecto es la siguiente:
-- `Public`: Directorio que contiene los archivos a los que acceden los usuarios para la ejecución del chat.
-* * `chat-client.js`: Scrip que gestiona la lógica del cliente web para el chat
-* * `index.html`, `index.css`, `index.js`: Archivos que definen y controlan la interfaz de usuario de la aplicación (clientes) a través del navegador.
-* * `logo-urjc.png`, `notificacion.mp3`: Archivos para completar la parte audiovisual
+- `public/`: Directorio que contiene los archivos accesibles por los usuarios para la ejecución del chat.
+  - `chat-client.js`: Script que gestiona la lógica del cliente web para el chat.
+  - `index.html`, `index.css`, `index.js`: Archivos que definen y controlan la interfaz de usuario de la aplicación (clientes) a través del navegador.
+  - `logo-urjc.png`, `notificacion.mp3`: Archivos para completar la parte audiovisual.
 
 - `chat-server.js`: Script que gestiona el servidor de chat en tiempo real con Node.js, Express y Socket.IO.
 - `package.json`: Archivo que incluye dependencias del proyecto. Útil para instalarlas de forma automática.
+
 
 
 
