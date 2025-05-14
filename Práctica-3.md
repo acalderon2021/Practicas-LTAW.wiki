@@ -2,12 +2,18 @@
 
 ## Contenidos
 
+* [📝 Datos del proyecto](#datos-del-proyecto)
 * [📌 Documentación Técnica](#-documentación-técnica)
 * [🧑‍💻 Manual de Usuario](#-manual-de-usuario)
 * [🚀 Mejoras](#-mejoras)
 * [Licencia](https://github.com/acalderon2021/Practicas-LTAW/wiki/Pr%C3%A1ctica-3#licencia)
 ---
+## Datos del proyecto
+### Autor: Adrián Calderón González
+### [Repositorio](https://github.com/acalderon2021/Practicas-LTAW/tree/main/P3)
+### Objetivo: Crear una aplicación Web de Chat utilizando websockets a través de la biblioteca Socket.io. 
 
+---
 ## 📌 Documentación Técnica
 
 ### Tecnologías utilizadas
